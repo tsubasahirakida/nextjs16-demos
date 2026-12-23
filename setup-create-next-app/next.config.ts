@@ -1,7 +1,7 @@
 import type { NextConfig } from 'next'
 
 const nextConfig: NextConfig = {
-  // next dev が AGENTS.md を書き足さないようにする
+  // AGENTS.md の書き込みと、アップグレードの案内を止める
   agentRules: false,
   experimental: {
     agentUpgrade: false,
